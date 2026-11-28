@@ -1,0 +1,3122 @@
+local ScreenGui = Instance.new("ScreenGui")
+local Frame = Instance.new("Frame")
+local ImageLabel = Instance.new("ImageLabel")
+local ScrollingFrame = Instance.new("ScrollingFrame")
+local TextLabel = Instance.new("TextLabel")
+local f3xlabel = Instance.new("TextLabel")
+local TextButton = Instance.new("TextButton")
+local TextButton_2 = Instance.new("TextButton")
+local TextButton_3 = Instance.new("TextButton")
+local TextButton_4 = Instance.new("TextButton")
+local TextButton_5 = Instance.new("TextButton")
+local TextButton_6 = Instance.new("TextButton")
+local TextButton_7 = Instance.new("TextButton")
+local TextButton_8 = Instance.new("TextButton")
+local TextButton_9 = Instance.new("TextButton")
+local TextButton_10 = Instance.new("TextButton")
+local TextButton_11 = Instance.new("TextButton")
+local TextButton_12 = Instance.new("TextButton")
+local TextButton_13 = Instance.new("TextButton")
+local TextButton_14 = Instance.new("TextButton")
+local TextButton_15 = Instance.new("TextButton")
+local TextButton_16 = Instance.new("TextButton")
+local TextButton_17 = Instance.new("TextButton")
+local TextButton_18 = Instance.new("TextButton")
+local TextButton_19 = Instance.new("TextButton")
+local TextButton_20 = Instance.new("TextButton")
+local TextButton_21 = Instance.new("TextButton")
+local TextButton_22 = Instance.new("TextButton")
+local TextButton_23 = Instance.new("TextButton")
+local TextButton_24 = Instance.new("TextButton")
+local TextButton_25 = Instance.new("TextButton")
+local TextButton_26 = Instance.new("TextButton")
+local TextButton_27 = Instance.new("TextButton")
+local TextButton_28 = Instance.new("TextButton")
+local TextButton_29 = Instance.new("TextButton")
+local TextButton_30 = Instance.new("TextButton")
+local TextButton_31 = Instance.new("TextButton")
+local TextButton_32 = Instance.new("TextButton")
+local TextButton_33 = Instance.new("TextButton")
+local TextButton_34 = Instance.new("TextButton")
+local TextButton_35 = Instance.new("TextButton")
+local TextButton_36 = Instance.new("TextButton")
+local TextButton_37 = Instance.new("TextButton")
+local TextButton_38 = Instance.new("TextButton")
+local TextButton_39 = Instance.new("TextButton")
+local TextButton_40 = Instance.new("TextButton")
+local TextButton_41 = Instance.new("TextButton")
+local TextButton_42 = Instance.new("TextButton")
+local TextButton_43 = Instance.new("TextButton")
+local TextButton_44 = Instance.new("TextButton")
+local TextButton_45 = Instance.new("TextButton")
+local TextButton_46 = Instance.new("TextButton")
+local TextButton_47 = Instance.new("TextButton")
+local TextButton_48 = Instance.new("TextButton")
+local TextButton_49 = Instance.new("TextButton")
+local TextButton_50 = Instance.new("TextButton")
+local TextButton_51 = Instance.new("TextButton")
+local TextButton_52 = Instance.new("TextButton")
+local TextButton_53 = Instance.new("TextButton")
+local TextButton_54 = Instance.new("TextButton")
+local TextButton_55 = Instance.new("TextButton")
+local f3xlabel_2 = Instance.new("TextLabel")
+local TextButton_56 = Instance.new("TextButton")
+local TextButton_57 = Instance.new("TextButton")
+local TextButton_58 = Instance.new("TextButton")
+local TextButton_59 = Instance.new("TextButton")
+local TextButton_60 = Instance.new("TextButton")
+local TextButton_61 = Instance.new("TextButton")
+local TextButton_62 = Instance.new("TextButton")
+local TextButton_63 = Instance.new("TextButton")
+local TextButton_64 = Instance.new("TextButton")
+local TextButton_65 = Instance.new("TextButton")
+local TextButton_66 = Instance.new("TextButton")
+local TextButton_67 = Instance.new("TextButton")
+local TextButton_68 = Instance.new("TextButton")
+local TextButton_69 = Instance.new("TextButton")
+local TextButton_70 = Instance.new("TextButton")
+local TextButton_71 = Instance.new("TextButton")
+local TextButton_72 = Instance.new("TextButton")
+local TextButton_73 = Instance.new("TextButton")
+local TextButton_74 = Instance.new("TextButton")
+local TextButton_75 = Instance.new("TextButton")
+local TextButton_76 = Instance.new("TextButton")
+local TextButton_77 = Instance.new("TextButton")
+local TextButton_78 = Instance.new("TextButton")
+local TextButton_79 = Instance.new("TextButton")
+local TextButton_80 = Instance.new("TextButton")
+local TextButton_81 = Instance.new("TextButton")
+local TextButton_82 = Instance.new("TextButton")
+local TextButton_83 = Instance.new("TextButton")
+local TextButton_84 = Instance.new("TextButton")
+local TextButton_85 = Instance.new("TextButton")
+local TextButton_86 = Instance.new("TextButton")
+local TextLabel_2 = Instance.new("TextLabel")
+local TextButton_87 = Instance.new("TextButton")
+local TextButton_88 = Instance.new("TextButton")
+local TextButton_89 = Instance.new("TextButton")
+local TextButton_90 = Instance.new("TextButton")
+
+-- Properties
+
+ScreenGui.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+ScreenGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+
+Frame.Parent = ScreenGui
+Frame.BackgroundColor3 = Color3.new(0, 0, 0)
+Frame.BorderColor3 = Color3.new(1, 1, 1)
+Frame.Position = UDim2.new(0.190476194, 0, 0.0127840908, 0)
+Frame.Size = UDim2.new(0, 494, 0, 409)
+
+ImageLabel.Parent = Frame
+ImageLabel.BackgroundColor3 = Color3.new(1, 1, 1)
+ImageLabel.BackgroundTransparency = 1
+ImageLabel.BorderColor3 = Color3.new(0, 0, 0)
+ImageLabel.BorderSizePixel = 0
+ImageLabel.Size = UDim2.new(0, 494, 0, 409)
+ImageLabel.Image = "rbxassetid://109131602768759"
+ImageLabel.ImageColor3 = Color3.new(0.560784, 0.560784, 0.560784)
+
+ScrollingFrame.Parent = ImageLabel
+ScrollingFrame.Active = true
+ScrollingFrame.BackgroundColor3 = Color3.new(1, 1, 1)
+ScrollingFrame.BackgroundTransparency = 1
+ScrollingFrame.BorderColor3 = Color3.new(0, 0, 0)
+ScrollingFrame.BorderSizePixel = 0
+ScrollingFrame.Position = UDim2.new(-3.08882377e-08, 0, 0.0146699268, 0)
+ScrollingFrame.Size = UDim2.new(0, 494, 0, 394)
+ScrollingFrame.CanvasPosition = Vector2.new(0, 130.833344)
+
+TextLabel.Parent = ScrollingFrame
+TextLabel.BackgroundColor3 = Color3.new(1, 1, 1)
+TextLabel.BackgroundTransparency = 1
+TextLabel.BorderColor3 = Color3.new(0, 0, 0)
+TextLabel.BorderSizePixel = 0
+TextLabel.Position = UDim2.new(0.297351986, 0, -0.00733496342, 0)
+TextLabel.Size = UDim2.new(0, 200, 0, 50)
+TextLabel.Font = Enum.Font.SourceSans
+TextLabel.Text = "Ultimate cZergui v4"
+TextLabel.TextColor3 = Color3.new(1, 1, 1)
+TextLabel.TextScaled = true
+TextLabel.TextSize = 14
+TextLabel.TextWrapped = true
+
+f3xlabel.Name = "f3x label"
+f3xlabel.Parent = ScrollingFrame
+f3xlabel.BackgroundColor3 = Color3.new(1, 1, 1)
+f3xlabel.BackgroundTransparency = 1
+f3xlabel.BorderColor3 = Color3.new(0, 0, 0)
+f3xlabel.BorderSizePixel = 0
+f3xlabel.Position = UDim2.new(0.360159695, 0, 0.0672371611, 0)
+f3xlabel.Size = UDim2.new(0, 137, 0, 22)
+f3xlabel.Font = Enum.Font.SourceSans
+f3xlabel.Text = "--F3X/HD Admin--"
+f3xlabel.TextColor3 = Color3.new(1, 1, 1)
+f3xlabel.TextSize = 12
+f3xlabel.TextWrapped = true
+
+TextButton.Parent = ScrollingFrame
+TextButton.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton.BackgroundTransparency = 0.25
+TextButton.BorderColor3 = Color3.new(1, 1, 1)
+TextButton.Position = UDim2.new(0.178247079, 0, 0.0941320285, 0)
+TextButton.Size = UDim2.new(0, 76, 0, 30)
+TextButton.Font = Enum.Font.SourceSans
+TextButton.Text = "Skybox"
+TextButton.TextColor3 = Color3.new(1, 1, 1)
+TextButton.TextScaled = true
+TextButton.TextSize = 14
+TextButton.TextWrapped = true
+
+TextButton_2.Parent = ScrollingFrame
+TextButton_2.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_2.BackgroundTransparency = 0.25
+TextButton_2.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_2.Position = UDim2.new(0.34872523, 0, 0.0941320285, 0)
+TextButton_2.Size = UDim2.new(0, 76, 0, 30)
+TextButton_2.Font = Enum.Font.SourceSans
+TextButton_2.Text = "Delete Skybox"
+TextButton_2.TextColor3 = Color3.new(1, 1, 1)
+TextButton_2.TextScaled = true
+TextButton_2.TextSize = 14
+TextButton_2.TextWrapped = true
+
+TextButton_3.Parent = ScrollingFrame
+TextButton_3.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_3.BackgroundTransparency = 0.25
+TextButton_3.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_3.Position = UDim2.new(0.515045404, 0, 0.0941320285, 0)
+TextButton_3.Size = UDim2.new(0, 76, 0, 30)
+TextButton_3.Font = Enum.Font.SourceSans
+TextButton_3.Text = "Particles"
+TextButton_3.TextColor3 = Color3.new(1, 1, 1)
+TextButton_3.TextScaled = true
+TextButton_3.TextSize = 14
+TextButton_3.TextWrapped = true
+
+TextButton_4.Parent = ScrollingFrame
+TextButton_4.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_4.BackgroundTransparency = 0.25
+TextButton_4.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_4.Position = UDim2.new(0.67720753, 0, 0.0941320285, 0)
+TextButton_4.Size = UDim2.new(0, 76, 0, 30)
+TextButton_4.Font = Enum.Font.SourceSans
+TextButton_4.Text = "Color Spam"
+TextButton_4.TextColor3 = Color3.new(1, 1, 1)
+TextButton_4.TextScaled = true
+TextButton_4.TextSize = 14
+TextButton_4.TextWrapped = true
+
+TextButton_5.Parent = ScrollingFrame
+TextButton_5.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_5.BackgroundTransparency = 0.25
+TextButton_5.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_5.Position = UDim2.new(0.843408763, 0, 0.0941320285, 0)
+TextButton_5.Size = UDim2.new(0, 63, 0, 30)
+TextButton_5.Font = Enum.Font.SourceSans
+TextButton_5.Text = "Hint"
+TextButton_5.TextColor3 = Color3.new(1, 1, 1)
+TextButton_5.TextScaled = true
+TextButton_5.TextSize = 14
+TextButton_5.TextWrapped = true
+
+TextButton_6.Parent = ScrollingFrame
+TextButton_6.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_6.BackgroundTransparency = 0.25
+TextButton_6.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_6.Position = UDim2.new(0.00651212595, 0, 0.138141811, 0)
+TextButton_6.Size = UDim2.new(0, 76, 0, 30)
+TextButton_6.Font = Enum.Font.SourceSans
+TextButton_6.Text = " Skybox 2"
+TextButton_6.TextColor3 = Color3.new(1, 1, 1)
+TextButton_6.TextScaled = true
+TextButton_6.TextSize = 14
+TextButton_6.TextWrapped = true
+
+TextButton_7.Parent = ScrollingFrame
+TextButton_7.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_7.BackgroundTransparency = 0.25
+TextButton_7.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_7.Position = UDim2.new(0.176594093, 0, 0.138141811, 0)
+TextButton_7.Size = UDim2.new(0, 76, 0, 30)
+TextButton_7.Font = Enum.Font.SourceSans
+TextButton_7.Text = " Skybox 3"
+TextButton_7.TextColor3 = Color3.new(1, 1, 1)
+TextButton_7.TextScaled = true
+TextButton_7.TextSize = 14
+TextButton_7.TextWrapped = true
+
+TextButton_8.Parent = ScrollingFrame
+TextButton_8.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_8.BackgroundTransparency = 0.25
+TextButton_8.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_8.Position = UDim2.new(0.34872523, 0, 0.138141811, 0)
+TextButton_8.Size = UDim2.new(0, 76, 0, 30)
+TextButton_8.Font = Enum.Font.SourceSans
+TextButton_8.Text = "Kill All"
+TextButton_8.TextColor3 = Color3.new(1, 1, 1)
+TextButton_8.TextScaled = true
+TextButton_8.TextSize = 14
+TextButton_8.TextWrapped = true
+
+TextButton_9.Parent = ScrollingFrame
+TextButton_9.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_9.BackgroundTransparency = 0.25
+TextButton_9.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_9.Position = UDim2.new(0.514708877, 0, 0.138141811, 0)
+TextButton_9.Size = UDim2.new(0, 76, 0, 30)
+TextButton_9.Font = Enum.Font.SourceSans
+TextButton_9.Text = "Smoke All"
+TextButton_9.TextColor3 = Color3.new(1, 1, 1)
+TextButton_9.TextScaled = true
+TextButton_9.TextSize = 14
+TextButton_9.TextWrapped = true
+
+TextButton_10.Parent = ScrollingFrame
+TextButton_10.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_10.BackgroundTransparency = 0.25
+TextButton_10.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_10.Position = UDim2.new(0.678643286, 0, 0.138141811, 0)
+TextButton_10.Size = UDim2.new(0, 76, 0, 30)
+TextButton_10.Font = Enum.Font.SourceSans
+TextButton_10.Text = "Fire All"
+TextButton_10.TextColor3 = Color3.new(1, 1, 1)
+TextButton_10.TextScaled = true
+TextButton_10.TextSize = 14
+TextButton_10.TextWrapped = true
+
+TextButton_11.Parent = ScrollingFrame
+TextButton_11.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_11.BackgroundTransparency = 0.25
+TextButton_11.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_11.Position = UDim2.new(0.843408763, 0, 0.13702482, 0)
+TextButton_11.Size = UDim2.new(0, 63, 0, 30)
+TextButton_11.Font = Enum.Font.SourceSans
+TextButton_11.Text = "Message"
+TextButton_11.TextColor3 = Color3.new(1, 1, 1)
+TextButton_11.TextScaled = true
+TextButton_11.TextSize = 14
+TextButton_11.TextWrapped = true
+
+TextButton_12.Parent = ScrollingFrame
+TextButton_12.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_12.BackgroundTransparency = 0.25
+TextButton_12.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_12.Position = UDim2.new(0.0065121362, 0, 0.180184439, 0)
+TextButton_12.Size = UDim2.new(0, 76, 0, 30)
+TextButton_12.Font = Enum.Font.SourceSans
+TextButton_12.Text = "Neon Parts"
+TextButton_12.TextColor3 = Color3.new(1, 1, 1)
+TextButton_12.TextScaled = true
+TextButton_12.TextSize = 14
+TextButton_12.TextWrapped = true
+
+TextButton_13.Parent = ScrollingFrame
+TextButton_13.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_13.BackgroundTransparency = 0.25
+TextButton_13.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_13.Position = UDim2.new(0.176552594, 0, 0.182257101, 0)
+TextButton_13.Size = UDim2.new(0, 76, 0, 30)
+TextButton_13.Font = Enum.Font.SourceSans
+TextButton_13.Text = "Scythe"
+TextButton_13.TextColor3 = Color3.new(1, 1, 1)
+TextButton_13.TextScaled = true
+TextButton_13.TextSize = 14
+TextButton_13.TextWrapped = true
+
+TextButton_14.Parent = ScrollingFrame
+TextButton_14.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_14.BackgroundTransparency = 0.25
+TextButton_14.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_14.Position = UDim2.new(0.348617375, 0, 0.183107257, 0)
+TextButton_14.Size = UDim2.new(0, 76, 0, 30)
+TextButton_14.Font = Enum.Font.SourceSans
+TextButton_14.Text = "R6 All"
+TextButton_14.TextColor3 = Color3.new(1, 1, 1)
+TextButton_14.TextScaled = true
+TextButton_14.TextSize = 14
+TextButton_14.TextWrapped = true
+
+TextButton_15.Parent = ScrollingFrame
+TextButton_15.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_15.BackgroundTransparency = 0.25
+TextButton_15.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_15.Position = UDim2.new(0.514609277, 0, 0.182362601, 0)
+TextButton_15.Size = UDim2.new(0, 76, 0, 30)
+TextButton_15.Font = Enum.Font.SourceSans
+TextButton_15.Text = "Fencing Map"
+TextButton_15.TextColor3 = Color3.new(1, 1, 1)
+TextButton_15.TextScaled = true
+TextButton_15.TextSize = 14
+TextButton_15.TextWrapped = true
+
+TextButton_16.Parent = ScrollingFrame
+TextButton_16.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_16.BackgroundTransparency = 0.25
+TextButton_16.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_16.Position = UDim2.new(0.678576887, 0, 0.18624109, 0)
+TextButton_16.Size = UDim2.new(0, 76, 0, 30)
+TextButton_16.Font = Enum.Font.SourceSans
+TextButton_16.Text = "Fog"
+TextButton_16.TextColor3 = Color3.new(1, 1, 1)
+TextButton_16.TextScaled = true
+TextButton_16.TextSize = 14
+TextButton_16.TextWrapped = true
+
+TextButton_17.Parent = ScrollingFrame
+TextButton_17.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_17.BackgroundTransparency = 0.25
+TextButton_17.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_17.Position = UDim2.new(0.843408763, 0, 0.183107257, 0)
+TextButton_17.Size = UDim2.new(0, 63, 0, 30)
+TextButton_17.Font = Enum.Font.SourceSans
+TextButton_17.Text = "Disco"
+TextButton_17.TextColor3 = Color3.new(1, 1, 1)
+TextButton_17.TextScaled = true
+TextButton_17.TextSize = 14
+TextButton_17.TextWrapped = true
+
+TextButton_18.Parent = ScrollingFrame
+TextButton_18.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_18.BackgroundTransparency = 0.25
+TextButton_18.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_18.Position = UDim2.new(0.0065121362, 0, 0.223821893, 0)
+TextButton_18.Size = UDim2.new(0, 76, 0, 30)
+TextButton_18.Font = Enum.Font.SourceSans
+TextButton_18.Text = "Loop Rotate"
+TextButton_18.TextColor3 = Color3.new(1, 1, 1)
+TextButton_18.TextScaled = true
+TextButton_18.TextSize = 14
+TextButton_18.TextWrapped = true
+
+TextButton_19.Parent = ScrollingFrame
+TextButton_19.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_19.BackgroundTransparency = 0.25
+TextButton_19.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_19.Position = UDim2.new(0.176552594, 0, 0.224299729, 0)
+TextButton_19.Size = UDim2.new(0, 76, 0, 30)
+TextButton_19.Font = Enum.Font.SourceSans
+TextButton_19.Text = "Create Baseplate"
+TextButton_19.TextColor3 = Color3.new(1, 1, 1)
+TextButton_19.TextScaled = true
+TextButton_19.TextSize = 14
+TextButton_19.TextWrapped = true
+
+TextButton_20.Parent = ScrollingFrame
+TextButton_20.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_20.BackgroundTransparency = 0.25
+TextButton_20.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_20.Position = UDim2.new(0.348617375, 0, 0.224299729, 0)
+TextButton_20.Size = UDim2.new(0, 76, 0, 30)
+TextButton_20.Font = Enum.Font.SourceSans
+TextButton_20.Text = "Become cZerkidd (name changes too)"
+TextButton_20.TextColor3 = Color3.new(1, 1, 1)
+TextButton_20.TextScaled = true
+TextButton_20.TextSize = 14
+TextButton_20.TextWrapped = true
+
+TextButton_21.Parent = ScrollingFrame
+TextButton_21.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_21.BackgroundTransparency = 0.25
+TextButton_21.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_21.Position = UDim2.new(0.514609277, 0, 0.223927394, 0)
+TextButton_21.Size = UDim2.new(0, 76, 0, 30)
+TextButton_21.Font = Enum.Font.SourceSans
+TextButton_21.Text = "Un Anchor"
+TextButton_21.TextColor3 = Color3.new(1, 1, 1)
+TextButton_21.TextScaled = true
+TextButton_21.TextSize = 14
+TextButton_21.TextWrapped = true
+
+TextButton_22.Parent = ScrollingFrame
+TextButton_22.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_22.BackgroundTransparency = 0.25
+TextButton_22.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_22.Position = UDim2.new(0.678576887, 0, 0.223555058, 0)
+TextButton_22.Size = UDim2.new(0, 76, 0, 30)
+TextButton_22.Font = Enum.Font.SourceSans
+TextButton_22.Text = "Teams"
+TextButton_22.TextColor3 = Color3.new(1, 1, 1)
+TextButton_22.TextScaled = true
+TextButton_22.TextSize = 14
+TextButton_22.TextWrapped = true
+
+TextButton_23.Parent = ScrollingFrame
+TextButton_23.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_23.BackgroundTransparency = 0.25
+TextButton_23.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_23.Position = UDim2.new(0.84138447, 0, 0.224299729, 0)
+TextButton_23.Size = UDim2.new(0, 63, 0, 30)
+TextButton_23.Font = Enum.Font.SourceSans
+TextButton_23.Text = "BigHead"
+TextButton_23.TextColor3 = Color3.new(1, 1, 1)
+TextButton_23.TextScaled = true
+TextButton_23.TextSize = 14
+TextButton_23.TextWrapped = true
+
+TextButton_24.Parent = ScrollingFrame
+TextButton_24.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_24.BackgroundTransparency = 0.25
+TextButton_24.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_24.Position = UDim2.new(0.006512105, 0, 0.270009845, 0)
+TextButton_24.Size = UDim2.new(0, 476, 0, 51)
+TextButton_24.Font = Enum.Font.SourceSans
+TextButton_24.Text = "Delete Everything"
+TextButton_24.TextColor3 = Color3.new(1, 1, 1)
+TextButton_24.TextScaled = true
+TextButton_24.TextSize = 14
+TextButton_24.TextWrapped = true
+
+TextButton_25.Parent = ScrollingFrame
+TextButton_25.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_25.BackgroundTransparency = 0.25
+TextButton_25.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_25.Position = UDim2.new(0.0077689169, 0, 0.339853287, 0)
+TextButton_25.Size = UDim2.new(0, 76, 0, 30)
+TextButton_25.Font = Enum.Font.SourceSans
+TextButton_25.Text = "Shedletsky"
+TextButton_25.TextColor3 = Color3.new(1, 1, 1)
+TextButton_25.TextScaled = true
+TextButton_25.TextSize = 14
+TextButton_25.TextWrapped = true
+
+TextButton_26.Parent = ScrollingFrame
+TextButton_26.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_26.BackgroundTransparency = 0.25
+TextButton_26.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_26.Position = UDim2.new(0.177809373, 0, 0.339853287, 0)
+TextButton_26.Size = UDim2.new(0, 76, 0, 30)
+TextButton_26.Font = Enum.Font.SourceSans
+TextButton_26.Text = "Spinning Skybox"
+TextButton_26.TextColor3 = Color3.new(1, 1, 1)
+TextButton_26.TextScaled = true
+TextButton_26.TextSize = 14
+TextButton_26.TextWrapped = true
+
+TextButton_27.Parent = ScrollingFrame
+TextButton_27.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_27.BackgroundTransparency = 0.25
+TextButton_27.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_27.Position = UDim2.new(0.347849846, 0, 0.339853287, 0)
+TextButton_27.Size = UDim2.new(0, 76, 0, 30)
+TextButton_27.Font = Enum.Font.SourceSans
+TextButton_27.Text = "Grab Knife"
+TextButton_27.TextColor3 = Color3.new(1, 1, 1)
+TextButton_27.TextScaled = true
+TextButton_27.TextSize = 14
+TextButton_27.TextWrapped = true
+
+TextButton_28.Parent = ScrollingFrame
+TextButton_28.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_28.BackgroundTransparency = 0.25
+TextButton_28.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_28.Position = UDim2.new(0.513841748, 0, 0.339853287, 0)
+TextButton_28.Size = UDim2.new(0, 76, 0, 30)
+TextButton_28.Font = Enum.Font.SourceSans
+TextButton_28.Text = "i0rb"
+TextButton_28.TextColor3 = Color3.new(1, 1, 1)
+TextButton_28.TextScaled = true
+TextButton_28.TextSize = 14
+TextButton_28.TextWrapped = true
+
+TextButton_29.Parent = ScrollingFrame
+TextButton_29.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_29.BackgroundTransparency = 0.25
+TextButton_29.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_29.Position = UDim2.new(0.677809358, 0, 0.339853287, 0)
+TextButton_29.Size = UDim2.new(0, 76, 0, 30)
+TextButton_29.Font = Enum.Font.SourceSans
+TextButton_29.Text = "John Doe"
+TextButton_29.TextColor3 = Color3.new(1, 1, 1)
+TextButton_29.TextScaled = true
+TextButton_29.TextSize = 14
+TextButton_29.TextWrapped = true
+
+TextButton_30.Parent = ScrollingFrame
+TextButton_30.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_30.BackgroundTransparency = 0.25
+TextButton_30.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_30.Position = UDim2.new(0.84138447, 0, 0.339214146, 0)
+TextButton_30.Size = UDim2.new(0, 63, 0, 30)
+TextButton_30.Font = Enum.Font.SourceSans
+TextButton_30.Text = "Particles 2"
+TextButton_30.TextColor3 = Color3.new(1, 1, 1)
+TextButton_30.TextScaled = true
+TextButton_30.TextSize = 14
+TextButton_30.TextWrapped = true
+
+TextButton_31.Parent = ScrollingFrame
+TextButton_31.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_31.BackgroundTransparency = 0.25
+TextButton_31.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_31.Position = UDim2.new(0.0077689169, 0, 0.383863091, 0)
+TextButton_31.Size = UDim2.new(0, 76, 0, 30)
+TextButton_31.Font = Enum.Font.SourceSans
+TextButton_31.Text = "shadyHAX Skybox"
+TextButton_31.TextColor3 = Color3.new(1, 1, 1)
+TextButton_31.TextScaled = true
+TextButton_31.TextSize = 14
+TextButton_31.TextWrapped = true
+
+TextButton_32.Parent = ScrollingFrame
+TextButton_32.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_32.BackgroundTransparency = 0.25
+TextButton_32.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_32.Position = UDim2.new(0.177809373, 0, 0.383863091, 0)
+TextButton_32.Size = UDim2.new(0, 76, 0, 30)
+TextButton_32.Font = Enum.Font.SourceSans
+TextButton_32.Text = "shadyHAX Decal"
+TextButton_32.TextColor3 = Color3.new(1, 1, 1)
+TextButton_32.TextScaled = true
+TextButton_32.TextSize = 14
+TextButton_32.TextWrapped = true
+
+TextButton_33.Parent = ScrollingFrame
+TextButton_33.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_33.BackgroundTransparency = 0.25
+TextButton_33.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_33.Position = UDim2.new(0.347849846, 0, 0.383863091, 0)
+TextButton_33.Size = UDim2.new(0, 76, 0, 30)
+TextButton_33.Font = Enum.Font.SourceSans
+TextButton_33.Text = "Clone Heads"
+TextButton_33.TextColor3 = Color3.new(1, 1, 1)
+TextButton_33.TextScaled = true
+TextButton_33.TextSize = 14
+TextButton_33.TextWrapped = true
+
+TextButton_34.Parent = ScrollingFrame
+TextButton_34.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_34.BackgroundTransparency = 0.25
+TextButton_34.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_34.Position = UDim2.new(0.513841748, 0, 0.383863091, 0)
+TextButton_34.Size = UDim2.new(0, 76, 0, 30)
+TextButton_34.Font = Enum.Font.SourceSans
+TextButton_34.Text = "Rain Toad"
+TextButton_34.TextColor3 = Color3.new(1, 1, 1)
+TextButton_34.TextScaled = true
+TextButton_34.TextSize = 14
+TextButton_34.TextWrapped = true
+
+TextButton_35.Parent = ScrollingFrame
+TextButton_35.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_35.BackgroundTransparency = 0.25
+TextButton_35.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_35.Position = UDim2.new(0.677809358, 0, 0.383863091, 0)
+TextButton_35.Size = UDim2.new(0, 76, 0, 30)
+TextButton_35.Font = Enum.Font.SourceSans
+TextButton_35.Text = "Hint 2"
+TextButton_35.TextColor3 = Color3.new(1, 1, 1)
+TextButton_35.TextScaled = true
+TextButton_35.TextSize = 14
+TextButton_35.TextWrapped = true
+
+TextButton_36.Parent = ScrollingFrame
+TextButton_36.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_36.BackgroundTransparency = 0.25
+TextButton_36.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_36.Position = UDim2.new(0.84138447, 0, 0.383223921, 0)
+TextButton_36.Size = UDim2.new(0, 63, 0, 30)
+TextButton_36.Font = Enum.Font.SourceSans
+TextButton_36.Text = "Rain Trollface"
+TextButton_36.TextColor3 = Color3.new(1, 1, 1)
+TextButton_36.TextScaled = true
+TextButton_36.TextSize = 14
+TextButton_36.TextWrapped = true
+
+TextButton_37.Parent = ScrollingFrame
+TextButton_37.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_37.BackgroundTransparency = 0.25
+TextButton_37.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_37.Position = UDim2.new(0.0077689169, 0, 0.427872866, 0)
+TextButton_37.Size = UDim2.new(0, 76, 0, 30)
+TextButton_37.Font = Enum.Font.SourceSans
+TextButton_37.Text = "Become Thomas"
+TextButton_37.TextColor3 = Color3.new(1, 1, 1)
+TextButton_37.TextScaled = true
+TextButton_37.TextSize = 14
+TextButton_37.TextWrapped = true
+
+TextButton_38.Parent = ScrollingFrame
+TextButton_38.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_38.BackgroundTransparency = 0.25
+TextButton_38.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_38.Position = UDim2.new(0.177809373, 0, 0.427872866, 0)
+TextButton_38.Size = UDim2.new(0, 76, 0, 30)
+TextButton_38.Font = Enum.Font.SourceSans
+TextButton_38.Text = "cZer666 Skybox"
+TextButton_38.TextColor3 = Color3.new(1, 1, 1)
+TextButton_38.TextScaled = true
+TextButton_38.TextSize = 14
+TextButton_38.TextWrapped = true
+
+TextButton_39.Parent = ScrollingFrame
+TextButton_39.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_39.BackgroundTransparency = 0.25
+TextButton_39.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_39.Position = UDim2.new(0.347849846, 0, 0.427872866, 0)
+TextButton_39.Size = UDim2.new(0, 76, 0, 30)
+TextButton_39.Font = Enum.Font.SourceSans
+TextButton_39.Text = "cZer666 Decal"
+TextButton_39.TextColor3 = Color3.new(1, 1, 1)
+TextButton_39.TextScaled = true
+TextButton_39.TextSize = 14
+TextButton_39.TextWrapped = true
+
+TextButton_40.Parent = ScrollingFrame
+TextButton_40.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_40.BackgroundTransparency = 0.25
+TextButton_40.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_40.Position = UDim2.new(0.513841748, 0, 0.427872866, 0)
+TextButton_40.Size = UDim2.new(0, 76, 0, 30)
+TextButton_40.Font = Enum.Font.SourceSans
+TextButton_40.Text = "cZer666 Other Decal"
+TextButton_40.TextColor3 = Color3.new(1, 1, 1)
+TextButton_40.TextScaled = true
+TextButton_40.TextSize = 14
+TextButton_40.TextWrapped = true
+
+TextButton_41.Parent = ScrollingFrame
+TextButton_41.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_41.BackgroundTransparency = 0.25
+TextButton_41.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_41.Position = UDim2.new(0.677809358, 0, 0.427872866, 0)
+TextButton_41.Size = UDim2.new(0, 76, 0, 30)
+TextButton_41.Font = Enum.Font.SourceSans
+TextButton_41.Text = "Cat Skybox"
+TextButton_41.TextColor3 = Color3.new(1, 1, 1)
+TextButton_41.TextScaled = true
+TextButton_41.TextSize = 14
+TextButton_41.TextWrapped = true
+
+TextButton_42.Parent = ScrollingFrame
+TextButton_42.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_42.BackgroundTransparency = 0.25
+TextButton_42.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_42.Position = UDim2.new(0.843408763, 0, 0.427233696, 0)
+TextButton_42.Size = UDim2.new(0, 63, 0, 30)
+TextButton_42.Font = Enum.Font.SourceSans
+TextButton_42.Text = "Dancing Skeleton Skybox"
+TextButton_42.TextColor3 = Color3.new(1, 1, 1)
+TextButton_42.TextScaled = true
+TextButton_42.TextSize = 14
+TextButton_42.TextWrapped = true
+
+TextButton_43.Parent = ScrollingFrame
+TextButton_43.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_43.BackgroundTransparency = 0.25
+TextButton_43.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_43.Position = UDim2.new(0.0077689169, 0, 0.470048904, 0)
+TextButton_43.Size = UDim2.new(0, 76, 0, 30)
+TextButton_43.Font = Enum.Font.SourceSans
+TextButton_43.Text = "Spin All"
+TextButton_43.TextColor3 = Color3.new(1, 1, 1)
+TextButton_43.TextScaled = true
+TextButton_43.TextSize = 14
+TextButton_43.TextWrapped = true
+
+TextButton_44.Parent = ScrollingFrame
+TextButton_44.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_44.BackgroundTransparency = 0.25
+TextButton_44.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_44.Position = UDim2.new(0.177809373, 0, 0.47066015, 0)
+TextButton_44.Size = UDim2.new(0, 76, 0, 30)
+TextButton_44.Font = Enum.Font.SourceSans
+TextButton_44.Text = "Save Map"
+TextButton_44.TextColor3 = Color3.new(1, 1, 1)
+TextButton_44.TextScaled = true
+TextButton_44.TextSize = 14
+TextButton_44.TextWrapped = true
+
+TextButton_45.Parent = ScrollingFrame
+TextButton_45.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_45.BackgroundTransparency = 0.25
+TextButton_45.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_45.Position = UDim2.new(0.347849846, 0, 0.471271396, 0)
+TextButton_45.Size = UDim2.new(0, 76, 0, 30)
+TextButton_45.Font = Enum.Font.SourceSans
+TextButton_45.Text = "Load Map"
+TextButton_45.TextColor3 = Color3.new(1, 1, 1)
+TextButton_45.TextScaled = true
+TextButton_45.TextSize = 14
+TextButton_45.TextWrapped = true
+
+TextButton_46.Parent = ScrollingFrame
+TextButton_46.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_46.BackgroundTransparency = 0.25
+TextButton_46.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_46.Position = UDim2.new(0.513841748, 0, 0.471882641, 0)
+TextButton_46.Size = UDim2.new(0, 76, 0, 30)
+TextButton_46.Font = Enum.Font.SourceSans
+TextButton_46.Text = "Chat All"
+TextButton_46.TextColor3 = Color3.new(1, 1, 1)
+TextButton_46.TextScaled = true
+TextButton_46.TextSize = 14
+TextButton_46.TextWrapped = true
+
+TextButton_47.Parent = ScrollingFrame
+TextButton_47.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_47.BackgroundTransparency = 0.25
+TextButton_47.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_47.Position = UDim2.new(0.677809358, 0, 0.472493887, 0)
+TextButton_47.Size = UDim2.new(0, 76, 0, 30)
+TextButton_47.Font = Enum.Font.SourceSans
+TextButton_47.Text = "Goner"
+TextButton_47.TextColor3 = Color3.new(1, 1, 1)
+TextButton_47.TextScaled = true
+TextButton_47.TextSize = 14
+TextButton_47.TextWrapped = true
+
+TextButton_48.Parent = ScrollingFrame
+TextButton_48.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_48.BackgroundTransparency = 0.25
+TextButton_48.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_48.Position = UDim2.new(0.843408763, 0, 0.471854746, 0)
+TextButton_48.Size = UDim2.new(0, 63, 0, 30)
+TextButton_48.Font = Enum.Font.SourceSans
+TextButton_48.Text = "Avatars"
+TextButton_48.TextColor3 = Color3.new(1, 1, 1)
+TextButton_48.TextScaled = true
+TextButton_48.TextSize = 14
+TextButton_48.TextWrapped = true
+
+TextButton_49.Parent = ScrollingFrame
+TextButton_49.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_49.BackgroundTransparency = 0.25
+TextButton_49.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_49.Position = UDim2.new(0.0077689169, 0, 0.514058709, 0)
+TextButton_49.Size = UDim2.new(0, 76, 0, 30)
+TextButton_49.Font = Enum.Font.SourceSans
+TextButton_49.Text = "Title"
+TextButton_49.TextColor3 = Color3.new(1, 1, 1)
+TextButton_49.TextScaled = true
+TextButton_49.TextSize = 14
+TextButton_49.TextWrapped = true
+
+TextButton_50.Parent = ScrollingFrame
+TextButton_50.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_50.BackgroundTransparency = 0.25
+TextButton_50.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_50.Position = UDim2.new(0.177809373, 0, 0.514058709, 0)
+TextButton_50.Size = UDim2.new(0, 76, 0, 30)
+TextButton_50.Font = Enum.Font.SourceSans
+TextButton_50.Text = "Title Others"
+TextButton_50.TextColor3 = Color3.new(1, 1, 1)
+TextButton_50.TextScaled = true
+TextButton_50.TextSize = 14
+TextButton_50.TextWrapped = true
+
+TextButton_51.Parent = ScrollingFrame
+TextButton_51.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_51.BackgroundTransparency = 0.25
+TextButton_51.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_51.Position = UDim2.new(0.347849846, 0, 0.512836099, 0)
+TextButton_51.Size = UDim2.new(0, 76, 0, 30)
+TextButton_51.Font = Enum.Font.SourceSans
+TextButton_51.Text = "Alert"
+TextButton_51.TextColor3 = Color3.new(1, 1, 1)
+TextButton_51.TextScaled = true
+TextButton_51.TextSize = 14
+TextButton_51.TextWrapped = true
+
+TextButton_52.Parent = ScrollingFrame
+TextButton_52.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_52.BackgroundTransparency = 0.25
+TextButton_52.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_52.Position = UDim2.new(0.513841748, 0, 0.51405859, 0)
+TextButton_52.Size = UDim2.new(0, 76, 0, 30)
+TextButton_52.Font = Enum.Font.SourceSans
+TextButton_52.Text = "Alert 2"
+TextButton_52.TextColor3 = Color3.new(1, 1, 1)
+TextButton_52.TextScaled = true
+TextButton_52.TextSize = 14
+TextButton_52.TextWrapped = true
+
+TextButton_53.Parent = ScrollingFrame
+TextButton_53.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_53.BackgroundTransparency = 0.25
+TextButton_53.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_53.Position = UDim2.new(0.677809358, 0, 0.51405859, 0)
+TextButton_53.Size = UDim2.new(0, 76, 0, 30)
+TextButton_53.Font = Enum.Font.SourceSans
+TextButton_53.Text = "Night"
+TextButton_53.TextColor3 = Color3.new(1, 1, 1)
+TextButton_53.TextScaled = true
+TextButton_53.TextSize = 14
+TextButton_53.TextWrapped = true
+
+TextButton_54.Parent = ScrollingFrame
+TextButton_54.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_54.BackgroundTransparency = 0.25
+TextButton_54.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_54.Position = UDim2.new(0.84138447, 0, 0.514642, 0)
+TextButton_54.Size = UDim2.new(0, 63, 0, 30)
+TextButton_54.Font = Enum.Font.SourceSans
+TextButton_54.Text = "Day"
+TextButton_54.TextColor3 = Color3.new(1, 1, 1)
+TextButton_54.TextScaled = true
+TextButton_54.TextSize = 14
+TextButton_54.TextWrapped = true
+
+TextButton_55.Parent = ScrollingFrame
+TextButton_55.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_55.BackgroundTransparency = 0.25
+TextButton_55.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_55.Position = UDim2.new(0.00776891271, 0, 0.0941320285, 0)
+TextButton_55.Size = UDim2.new(0, 76, 0, 30)
+TextButton_55.Font = Enum.Font.SourceSans
+TextButton_55.Text = "Decal Spam"
+TextButton_55.TextColor3 = Color3.new(1, 1, 1)
+TextButton_55.TextScaled = true
+TextButton_55.TextSize = 14
+TextButton_55.TextWrapped = true
+
+f3xlabel_2.Name = "f3x label"
+f3xlabel_2.Parent = ScrollingFrame
+f3xlabel_2.BackgroundColor3 = Color3.new(1, 1, 1)
+f3xlabel_2.BackgroundTransparency = 1
+f3xlabel_2.BorderColor3 = Color3.new(0, 0, 0)
+f3xlabel_2.BorderSizePixel = 0
+f3xlabel_2.Position = UDim2.new(0.295327753, 0, 0.558272183, 0)
+f3xlabel_2.Size = UDim2.new(0, 186, 0, 22)
+f3xlabel_2.Font = Enum.Font.SourceSans
+f3xlabel_2.Text = "--Bypassed Music/Audios--"
+f3xlabel_2.TextColor3 = Color3.new(1, 1, 1)
+f3xlabel_2.TextScaled = true
+f3xlabel_2.TextSize = 19
+f3xlabel_2.TextWrapped = true
+
+TextButton_56.Parent = f3xlabel_2
+TextButton_56.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_56.BackgroundTransparency = 0.25
+TextButton_56.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_56.Position = UDim2.new(-0.769502521, 0, 1.74522126, 0)
+TextButton_56.Size = UDim2.new(0, 76, 0, 30)
+TextButton_56.Font = Enum.Font.SourceSans
+TextButton_56.Text = "k00pkidd Theme"
+TextButton_56.TextColor3 = Color3.new(1, 1, 1)
+TextButton_56.TextScaled = true
+TextButton_56.TextSize = 14
+TextButton_56.TextWrapped = true
+
+TextButton_57.Parent = f3xlabel_2
+TextButton_57.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_57.BackgroundTransparency = 0.25
+TextButton_57.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_57.Position = UDim2.new(-0.317889631, 0, 1.74522126, 0)
+TextButton_57.Size = UDim2.new(0, 76, 0, 30)
+TextButton_57.Font = Enum.Font.SourceSans
+TextButton_57.Text = "bodypartz"
+TextButton_57.TextColor3 = Color3.new(1, 1, 1)
+TextButton_57.TextScaled = true
+TextButton_57.TextSize = 14
+TextButton_57.TextWrapped = true
+
+TextButton_58.Parent = f3xlabel_2
+TextButton_58.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_58.BackgroundTransparency = 0.25
+TextButton_58.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_58.Position = UDim2.new(0.139099613, 0, 1.74522126, 0)
+TextButton_58.Size = UDim2.new(0, 76, 0, 30)
+TextButton_58.Font = Enum.Font.SourceSans
+TextButton_58.Text = "Theme 2"
+TextButton_58.TextColor3 = Color3.new(1, 1, 1)
+TextButton_58.TextScaled = true
+TextButton_58.TextSize = 14
+TextButton_58.TextWrapped = true
+
+TextButton_59.Parent = f3xlabel_2
+TextButton_59.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_59.BackgroundTransparency = 0.25
+TextButton_59.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_59.Position = UDim2.new(0.57995981, 0, 1.74522126, 0)
+TextButton_59.Size = UDim2.new(0, 76, 0, 30)
+TextButton_59.Font = Enum.Font.SourceSans
+TextButton_59.Text = "LNicky Theme"
+TextButton_59.TextColor3 = Color3.new(1, 1, 1)
+TextButton_59.TextScaled = true
+TextButton_59.TextSize = 14
+TextButton_59.TextWrapped = true
+
+TextButton_60.Parent = f3xlabel_2
+TextButton_60.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_60.BackgroundTransparency = 0.25
+TextButton_60.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_60.Position = UDim2.new(1.01544356, 0, 1.74522126, 0)
+TextButton_60.Size = UDim2.new(0, 76, 0, 30)
+TextButton_60.Font = Enum.Font.SourceSans
+TextButton_60.Text = "Blue2Spooky Theme"
+TextButton_60.TextColor3 = Color3.new(1, 1, 1)
+TextButton_60.TextScaled = true
+TextButton_60.TextSize = 14
+TextButton_60.TextWrapped = true
+
+TextButton_61.Parent = f3xlabel_2
+TextButton_61.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_61.BackgroundTransparency = 0.25
+TextButton_61.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_61.Position = UDim2.new(-0.764126182, 0, 3.51794839, 0)
+TextButton_61.Size = UDim2.new(0, 76, 0, 30)
+TextButton_61.Font = Enum.Font.SourceSans
+TextButton_61.Text = "shadyHAX Theme"
+TextButton_61.TextColor3 = Color3.new(1, 1, 1)
+TextButton_61.TextScaled = true
+TextButton_61.TextSize = 14
+TextButton_61.TextWrapped = true
+
+TextButton_62.Parent = f3xlabel_2
+TextButton_62.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_62.BackgroundTransparency = 0.25
+TextButton_62.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_62.Position = UDim2.new(-0.312513292, 0, 3.51794839, 0)
+TextButton_62.Size = UDim2.new(0, 76, 0, 30)
+TextButton_62.Font = Enum.Font.SourceSans
+TextButton_62.Text = "no escape"
+TextButton_62.TextColor3 = Color3.new(1, 1, 1)
+TextButton_62.TextScaled = true
+TextButton_62.TextSize = 14
+TextButton_62.TextWrapped = true
+
+TextButton_63.Parent = f3xlabel_2
+TextButton_63.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_63.BackgroundTransparency = 0.25
+TextButton_63.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_63.Position = UDim2.new(0.144475952, 0, 3.51794839, 0)
+TextButton_63.Size = UDim2.new(0, 76, 0, 30)
+TextButton_63.Font = Enum.Font.SourceSans
+TextButton_63.Text = "money machine"
+TextButton_63.TextColor3 = Color3.new(1, 1, 1)
+TextButton_63.TextScaled = true
+TextButton_63.TextSize = 14
+TextButton_63.TextWrapped = true
+
+TextButton_64.Parent = f3xlabel_2
+TextButton_64.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_64.BackgroundTransparency = 0.25
+TextButton_64.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_64.Position = UDim2.new(0.58533603, 0, 3.51794839, 0)
+TextButton_64.Size = UDim2.new(0, 76, 0, 30)
+TextButton_64.Font = Enum.Font.SourceSans
+TextButton_64.Text = "jumpstyle.exe"
+TextButton_64.TextColor3 = Color3.new(1, 1, 1)
+TextButton_64.TextScaled = true
+TextButton_64.TextSize = 14
+TextButton_64.TextWrapped = true
+
+TextButton_65.Parent = f3xlabel_2
+TextButton_65.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_65.BackgroundTransparency = 0.25
+TextButton_65.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_65.Position = UDim2.new(1.0208199, 0, 3.51794839, 0)
+TextButton_65.Size = UDim2.new(0, 76, 0, 30)
+TextButton_65.Font = Enum.Font.SourceSans
+TextButton_65.Text = "Random Hardstyle"
+TextButton_65.TextColor3 = Color3.new(1, 1, 1)
+TextButton_65.TextScaled = true
+TextButton_65.TextSize = 14
+TextButton_65.TextWrapped = true
+
+TextButton_66.Parent = f3xlabel_2
+TextButton_66.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_66.BackgroundTransparency = 0.25
+TextButton_66.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_66.Position = UDim2.new(1.45428765, 0, 3.51464224, 0)
+TextButton_66.Size = UDim2.new(0, 63, 0, 30)
+TextButton_66.Font = Enum.Font.SourceSans
+TextButton_66.Text = "gl00bkidd theme"
+TextButton_66.TextColor3 = Color3.new(1, 1, 1)
+TextButton_66.TextScaled = true
+TextButton_66.TextSize = 14
+TextButton_66.TextWrapped = true
+
+TextButton_67.Parent = f3xlabel_2
+TextButton_67.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_67.BackgroundTransparency = 0.25
+TextButton_67.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_67.Position = UDim2.new(-0.769502521, 0, 5.24522114, 0)
+TextButton_67.Size = UDim2.new(0, 76, 0, 30)
+TextButton_67.Font = Enum.Font.SourceSans
+TextButton_67.Text = "JUMPSTYLE LORD"
+TextButton_67.TextColor3 = Color3.new(1, 1, 1)
+TextButton_67.TextScaled = true
+TextButton_67.TextSize = 14
+TextButton_67.TextWrapped = true
+
+TextButton_68.Parent = f3xlabel_2
+TextButton_68.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_68.BackgroundTransparency = 0.25
+TextButton_68.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_68.Position = UDim2.new(-0.317889631, 0, 5.24522114, 0)
+TextButton_68.Size = UDim2.new(0, 76, 0, 30)
+TextButton_68.Font = Enum.Font.SourceSans
+TextButton_68.Text = "Another Hardstyle"
+TextButton_68.TextColor3 = Color3.new(1, 1, 1)
+TextButton_68.TextScaled = true
+TextButton_68.TextSize = 14
+TextButton_68.TextWrapped = true
+
+TextButton_69.Parent = f3xlabel_2
+TextButton_69.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_69.BackgroundTransparency = 0.25
+TextButton_69.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_69.Position = UDim2.new(0.139099613, 0, 5.24522114, 0)
+TextButton_69.Size = UDim2.new(0, 76, 0, 30)
+TextButton_69.Font = Enum.Font.SourceSans
+TextButton_69.Text = "END OF WORLD JUMPSTYLE"
+TextButton_69.TextColor3 = Color3.new(1, 1, 1)
+TextButton_69.TextScaled = true
+TextButton_69.TextSize = 14
+TextButton_69.TextWrapped = true
+
+TextButton_70.Parent = f3xlabel_2
+TextButton_70.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_70.BackgroundTransparency = 0.25
+TextButton_70.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_70.Position = UDim2.new(0.579959691, 0, 5.24522114, 0)
+TextButton_70.Size = UDim2.new(0, 76, 0, 30)
+TextButton_70.Font = Enum.Font.SourceSans
+TextButton_70.Text = "Spooky Scary Skeletons"
+TextButton_70.TextColor3 = Color3.new(1, 1, 1)
+TextButton_70.TextScaled = true
+TextButton_70.TextSize = 14
+TextButton_70.TextWrapped = true
+
+TextButton_71.Parent = f3xlabel_2
+TextButton_71.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_71.BackgroundTransparency = 0.25
+TextButton_71.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_71.Position = UDim2.new(1.01544356, 0, 5.24522114, 0)
+TextButton_71.Size = UDim2.new(0, 76, 0, 30)
+TextButton_71.Font = Enum.Font.SourceSans
+TextButton_71.Text = "ITS RAININ MEN"
+TextButton_71.TextColor3 = Color3.new(1, 1, 1)
+TextButton_71.TextScaled = true
+TextButton_71.TextSize = 14
+TextButton_71.TextWrapped = true
+
+TextButton_72.Parent = f3xlabel_2
+TextButton_72.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_72.BackgroundTransparency = 0.25
+TextButton_72.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_72.Position = UDim2.new(1.44891131, 0, 5.24191475, 0)
+TextButton_72.Size = UDim2.new(0, 63, 0, 30)
+TextButton_72.Font = Enum.Font.SourceSans
+TextButton_72.Text = "sonic twistin'"
+TextButton_72.TextColor3 = Color3.new(1, 1, 1)
+TextButton_72.TextScaled = true
+TextButton_72.TextSize = 14
+TextButton_72.TextWrapped = true
+
+TextButton_73.Parent = f3xlabel_2
+TextButton_73.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_73.BackgroundTransparency = 0.25
+TextButton_73.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_73.Position = UDim2.new(-0.764126182, 0, 7.01794863, 0)
+TextButton_73.Size = UDim2.new(0, 76, 0, 30)
+TextButton_73.Font = Enum.Font.SourceSans
+TextButton_73.Text = "Old Mat3L0rd Theme"
+TextButton_73.TextColor3 = Color3.new(1, 1, 1)
+TextButton_73.TextScaled = true
+TextButton_73.TextSize = 14
+TextButton_73.TextWrapped = true
+
+TextButton_74.Parent = f3xlabel_2
+TextButton_74.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_74.BackgroundTransparency = 0.25
+TextButton_74.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_74.Position = UDim2.new(-0.312513292, 0, 7.01794863, 0)
+TextButton_74.Size = UDim2.new(0, 76, 0, 30)
+TextButton_74.Font = Enum.Font.SourceSans
+TextButton_74.Text = "return of the tres"
+TextButton_74.TextColor3 = Color3.new(1, 1, 1)
+TextButton_74.TextScaled = true
+TextButton_74.TextSize = 14
+TextButton_74.TextWrapped = true
+
+TextButton_75.Parent = f3xlabel_2
+TextButton_75.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_75.BackgroundTransparency = 0.25
+TextButton_75.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_75.Position = UDim2.new(0.144475952, 0, 7.01794863, 0)
+TextButton_75.Size = UDim2.new(0, 76, 0, 30)
+TextButton_75.Font = Enum.Font.SourceSans
+TextButton_75.Text = "Old LNicky Theme"
+TextButton_75.TextColor3 = Color3.new(1, 1, 1)
+TextButton_75.TextScaled = true
+TextButton_75.TextSize = 14
+TextButton_75.TextWrapped = true
+
+TextButton_76.Parent = f3xlabel_2
+TextButton_76.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_76.BackgroundTransparency = 0.25
+TextButton_76.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_76.Position = UDim2.new(0.58533603, 0, 7.01794863, 0)
+TextButton_76.Size = UDim2.new(0, 76, 0, 30)
+TextButton_76.Font = Enum.Font.SourceSans
+TextButton_76.Text = "HR - WASSA"
+TextButton_76.TextColor3 = Color3.new(1, 1, 1)
+TextButton_76.TextScaled = true
+TextButton_76.TextSize = 14
+TextButton_76.TextWrapped = true
+
+TextButton_77.Parent = f3xlabel_2
+TextButton_77.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_77.BackgroundTransparency = 0.25
+TextButton_77.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_77.Position = UDim2.new(1.0208199, 0, 7.01794863, 0)
+TextButton_77.Size = UDim2.new(0, 76, 0, 30)
+TextButton_77.Font = Enum.Font.SourceSans
+TextButton_77.Text = "ohio song"
+TextButton_77.TextColor3 = Color3.new(1, 1, 1)
+TextButton_77.TextScaled = true
+TextButton_77.TextSize = 14
+TextButton_77.TextWrapped = true
+
+TextButton_78.Parent = f3xlabel_2
+TextButton_78.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_78.BackgroundTransparency = 0.25
+TextButton_78.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_78.Position = UDim2.new(1.45428765, 0, 7.01464224, 0)
+TextButton_78.Size = UDim2.new(0, 63, 0, 30)
+TextButton_78.Font = Enum.Font.SourceSans
+TextButton_78.Text = "real g00byy themee"
+TextButton_78.TextColor3 = Color3.new(1, 1, 1)
+TextButton_78.TextScaled = true
+TextButton_78.TextSize = 14
+TextButton_78.TextWrapped = true
+
+TextButton_79.Parent = f3xlabel_2
+TextButton_79.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_79.BackgroundTransparency = 0.25
+TextButton_79.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_79.Position = UDim2.new(-0.312513292, 0, 8.69976711, 0)
+TextButton_79.Size = UDim2.new(0, 76, 0, 30)
+TextButton_79.Font = Enum.Font.SourceSans
+TextButton_79.Text = "KHMER JUMPSTYLE"
+TextButton_79.TextColor3 = Color3.new(1, 1, 1)
+TextButton_79.TextScaled = true
+TextButton_79.TextSize = 14
+TextButton_79.TextWrapped = true
+
+TextButton_80.Parent = f3xlabel_2
+TextButton_80.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_80.BackgroundTransparency = 0.25
+TextButton_80.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_80.Position = UDim2.new(0.144475952, 0, 8.69976711, 0)
+TextButton_80.Size = UDim2.new(0, 76, 0, 30)
+TextButton_80.Font = Enum.Font.SourceSans
+TextButton_80.Text = "Another Jumpstyle"
+TextButton_80.TextColor3 = Color3.new(1, 1, 1)
+TextButton_80.TextScaled = true
+TextButton_80.TextSize = 14
+TextButton_80.TextWrapped = true
+
+TextButton_81.Parent = f3xlabel_2
+TextButton_81.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_81.BackgroundTransparency = 0.25
+TextButton_81.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_81.Position = UDim2.new(0.58533603, 0, 8.69976711, 0)
+TextButton_81.Size = UDim2.new(0, 76, 0, 30)
+TextButton_81.Font = Enum.Font.SourceSans
+TextButton_81.Text = "Another Another Hardstyle"
+TextButton_81.TextColor3 = Color3.new(1, 1, 1)
+TextButton_81.TextScaled = true
+TextButton_81.TextSize = 14
+TextButton_81.TextWrapped = true
+
+TextButton_82.Parent = f3xlabel_2
+TextButton_82.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_82.BackgroundTransparency = 0.25
+TextButton_82.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_82.Position = UDim2.new(1.0208199, 0, 8.69976711, 0)
+TextButton_82.Size = UDim2.new(0, 76, 0, 30)
+TextButton_82.Font = Enum.Font.SourceSans
+TextButton_82.Text = "HARDSTYLE HOUSE"
+TextButton_82.TextColor3 = Color3.new(1, 1, 1)
+TextButton_82.TextScaled = true
+TextButton_82.TextSize = 14
+TextButton_82.TextWrapped = true
+
+TextButton_83.Parent = f3xlabel_2
+TextButton_83.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_83.BackgroundTransparency = 0.25
+TextButton_83.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_83.Position = UDim2.new(0.144475952, 0, 10.3815851, 0)
+TextButton_83.Size = UDim2.new(0, 76, 0, 30)
+TextButton_83.Font = Enum.Font.SourceSans
+TextButton_83.Text = "erika"
+TextButton_83.TextColor3 = Color3.new(1, 1, 1)
+TextButton_83.TextScaled = true
+TextButton_83.TextSize = 14
+TextButton_83.TextWrapped = true
+
+TextButton_84.Parent = f3xlabel_2
+TextButton_84.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_84.BackgroundTransparency = 0.25
+TextButton_84.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_84.Position = UDim2.new(0.58533603, 0, 10.3815851, 0)
+TextButton_84.Size = UDim2.new(0, 76, 0, 30)
+TextButton_84.Font = Enum.Font.SourceSans
+TextButton_84.Text = "Subway 6ists"
+TextButton_84.TextColor3 = Color3.new(1, 1, 1)
+TextButton_84.TextScaled = true
+TextButton_84.TextSize = 14
+TextButton_84.TextWrapped = true
+
+TextButton_85.Parent = f3xlabel_2
+TextButton_85.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_85.BackgroundTransparency = 0.25
+TextButton_85.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_85.Position = UDim2.new(0.38103494, 0, 12.0634031, 0)
+TextButton_85.Size = UDim2.new(0, 76, 0, 30)
+TextButton_85.Font = Enum.Font.SourceSans
+TextButton_85.Text = "like u always did"
+TextButton_85.TextColor3 = Color3.new(1, 1, 1)
+TextButton_85.TextScaled = true
+TextButton_85.TextSize = 14
+TextButton_85.TextWrapped = true
+
+TextButton_86.Parent = f3xlabel_2
+TextButton_86.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_86.BackgroundTransparency = 0.25
+TextButton_86.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_86.Position = UDim2.new(1.44891131, 0, 1.74191487, 0)
+TextButton_86.Size = UDim2.new(0, 63, 0, 30)
+TextButton_86.Font = Enum.Font.SourceSans
+TextButton_86.Text = "Pr0fessi0nalN00ba Theme"
+TextButton_86.TextColor3 = Color3.new(1, 1, 1)
+TextButton_86.TextScaled = true
+TextButton_86.TextSize = 14
+TextButton_86.TextWrapped = true
+
+TextLabel_2.Parent = ScrollingFrame
+TextLabel_2.BackgroundColor3 = Color3.new(1, 1, 1)
+TextLabel_2.BackgroundTransparency = 1
+TextLabel_2.BorderColor3 = Color3.new(0, 0, 0)
+TextLabel_2.BorderSizePixel = 0
+TextLabel_2.Position = UDim2.new(0.360159695, 0, 0.0403422974, 0)
+TextLabel_2.Size = UDim2.new(0, 137, 0, 22)
+TextLabel_2.Font = Enum.Font.SourceSans
+TextLabel_2.Text = "by @cZerkidd [Team cZerkidd}"
+TextLabel_2.TextColor3 = Color3.new(1, 1, 1)
+TextLabel_2.TextSize = 12
+TextLabel_2.TextWrapped = true
+
+TextButton_87.Parent = ScrollingFrame
+TextButton_87.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_87.BackgroundTransparency = 0.25
+TextButton_87.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_87.Position = UDim2.new(0.866560817, 0, 0.0110024447, 0)
+TextButton_87.Size = UDim2.new(0, 52, 0, 30)
+TextButton_87.Font = Enum.Font.SourceSans
+TextButton_87.Text = "Btools"
+TextButton_87.TextColor3 = Color3.new(1, 1, 1)
+TextButton_87.TextScaled = true
+TextButton_87.TextSize = 14
+TextButton_87.TextWrapped = true
+
+TextButton_88.Parent = ScrollingFrame
+TextButton_88.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_88.BackgroundTransparency = 0.25
+TextButton_88.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_88.Position = UDim2.new(0.736896992, 0, 0.0110024447, 0)
+TextButton_88.Size = UDim2.new(0, 52, 0, 30)
+TextButton_88.Font = Enum.Font.SourceSans
+TextButton_88.Text = "Theme"
+TextButton_88.TextColor3 = Color3.new(1, 1, 1)
+TextButton_88.TextScaled = true
+TextButton_88.TextSize = 14
+TextButton_88.TextWrapped = true
+
+TextButton_89.Parent = ScrollingFrame
+TextButton_89.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_89.BackgroundTransparency = 0.25
+TextButton_89.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_89.Position = UDim2.new(0.135463402, 0, 0.0110024447, 0)
+TextButton_89.Size = UDim2.new(0, 52, 0, 30)
+TextButton_89.Font = Enum.Font.SourceSans
+TextButton_89.Text = "RE"
+TextButton_89.TextColor3 = Color3.new(1, 1, 1)
+TextButton_89.TextScaled = true
+TextButton_89.TextSize = 14
+TextButton_89.TextWrapped = true
+
+TextButton_90.Parent = ScrollingFrame
+TextButton_90.BackgroundColor3 = Color3.new(0, 0, 0)
+TextButton_90.BackgroundTransparency = 0.25
+TextButton_90.BorderColor3 = Color3.new(1, 1, 1)
+TextButton_90.Position = UDim2.new(0.00776891271, 0, 0.0110024447, 0)
+TextButton_90.Size = UDim2.new(0, 52, 0, 30)
+TextButton_90.Font = Enum.Font.SourceSans
+TextButton_90.Text = "R6"
+TextButton_90.TextColor3 = Color3.new(1, 1, 1)
+TextButton_90.TextScaled = true
+TextButton_90.TextSize = 14
+TextButton_90.TextWrapped = true
+
+-- Scripts
+
+local function PDDUG_fake_script() -- Frame.LocalScript 
+	local script = Instance.new('LocalScript', Frame)
+
+	local frame = script.Parent
+	local userInputService = game:GetService("UserInputService")
+	
+	local dragging = false
+	local dragInput
+	local dragStart
+	local startPos
+	
+	local function update(input)
+		if not dragging then return end
+		local delta = input.Position - dragStart
+		frame.Position = UDim2.new(startPos.X.Scale, startPos.X.Offset + delta.X, startPos.Y.Scale, startPos.Y.Offset + delta.Y)
+	end
+	
+	frame.InputBegan:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+			dragging = true
+			dragStart = input.Position
+			startPos = frame.Position
+	
+			input.Changed:Connect(function()
+				if input.UserInputState == Enum.UserInputState.End then
+					dragging = false
+				end
+			end)
+		end
+	end)
+	
+	frame.InputChanged:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseMovement or input.UserInputType == Enum.UserInputType.Touch then
+			dragInput = input
+		end
+	end)
+	
+	userInputService.InputChanged:Connect(function(input)
+		if input == dragInput then
+			update(input)
+		end
+	end)
+	
+end
+coroutine.wrap(PDDUG_fake_script)()
+local function ZBCM_fake_script() -- TextButton.LocalScript 
+	local script = Instance.new('LocalScript', TextButton)
+
+	
+end
+coroutine.wrap(ZBCM_fake_script)()
+local function EVJEFIF_fake_script() -- TextButton_5.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_5)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";sh cZerkidd rekted this server..")
+	end)
+end
+coroutine.wrap(EVJEFIF_fake_script)()
+local function TZGARQG_fake_script() -- TextButton_8.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_8)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";kill all")
+	end)
+end
+coroutine.wrap(TZGARQG_fake_script)()
+local function AHMHLAF_fake_script() -- TextButton_9.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_9)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";smoke all")
+	end)
+end
+coroutine.wrap(AHMHLAF_fake_script)()
+local function TBACI_fake_script() -- TextButton_10.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_10)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";fire all")
+	end)
+	
+end
+coroutine.wrap(TBACI_fake_script)()
+local function KYYF_fake_script() -- TextButton_11.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_11)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";sm TEAM CZERKIDD WAS HERE")
+	end)
+end
+coroutine.wrap(KYYF_fake_script)()
+local function TCOTX_fake_script() -- TextButton_12.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_12)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";neon all")
+	end)
+end
+coroutine.wrap(TCOTX_fake_script)()
+local function MGGHMN_fake_script() -- TextButton_14.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_14)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";R6 all")
+	end)
+end
+coroutine.wrap(MGGHMN_fake_script)()
+local function WYVUUR_fake_script() -- TextButton_16.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_16)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";fog")
+	end)
+end
+coroutine.wrap(WYVUUR_fake_script)()
+local function YNGWUUE_fake_script() -- TextButton_17.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_17)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";disco")
+	end)
+end
+coroutine.wrap(YNGWUUE_fake_script)()
+local function OYML_fake_script() -- TextButton_20.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_20)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";char me cZer_kidd ;name me cZerkidd ;chatname me cZerkidd pink")
+	end)
+end
+coroutine.wrap(OYML_fake_script)()
+local function IYLSDA_fake_script() -- TextButton_22.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_22)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";createteam cZerkidd")
+	end)
+end
+coroutine.wrap(IYLSDA_fake_script)()
+local function AHDGA_fake_script() -- TextButton_23.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_23)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";bighead all")
+	end)
+end
+coroutine.wrap(AHDGA_fake_script)()
+local function UJIYJX_fake_script() -- TextButton_32.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_32)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local player = game.Players.LocalPlayer
+		local char = player.Character
+		local tool
+		for i,v in player:GetDescendants() do
+			if v.Name == "SyncAPI" then
+				tool = v.Parent
+			end
+		end
+		for i,v in game.ReplicatedStorage:GetDescendants() do
+			if v.Name == "SyncAPI" then
+				tool = v.Parent
+			end
+		end
+		remote = tool.SyncAPI.ServerEndpoint
+		function _(args)
+			remote:InvokeServer(unpack(args))
+		end
+		function SetCollision(part,boolean)
+			local args = {
+				[1] = "SyncCollision",
+				[2] = {
+					[1] = {
+						["Part"] = part,
+						["CanCollide"] = boolean
+					}
+				}
+			}
+			_(args)
+		end
+		function SetAnchor(boolean,part)
+			local args = {
+				[1] = "SyncAnchor",
+				[2] = {
+					[1] = {
+						["Part"] = part,
+						["Anchored"] = boolean
+					}
+				}
+			}
+			_(args)
+		end
+		function CreatePart(cf,parent)
+			local args = {
+				[1] = "CreatePart",
+				[2] = "Normal",
+				[3] = cf,
+				[4] = parent
+			}
+			_(args)
+		end
+		function DestroyPart(part)
+			local args = {
+				[1] = "Remove",
+				[2] = {
+					[1] = part
+				}
+			}
+			_(args)
+		end
+		function MovePart(part,cf)
+			local args = {
+				[1] = "SyncMove",
+				[2] = {
+					[1] = {
+						["Part"] = part,
+						["CFrame"] = cf
+					}
+				}
+			}
+			_(args)
+		end
+		function Resize(part,size,cf)
+			local args = {
+				[1] = "SyncResize",
+				[2] = {
+					[1] = {
+						["Part"] = part,
+						["CFrame"] = cf,
+						["Size"] = size
+					}
+				}
+			}
+			_(args)
+		end
+		function AddMesh(part)
+			local args = {
+				[1] = "CreateMeshes",
+				[2] = {
+					[1] = {
+						["Part"] = part
+					}
+				}
+			}
+			_(args)
+		end
+	
+		function SetMesh(part,meshid)
+			local args = {
+				[1] = "SyncMesh",
+				[2] = {
+					[1] = {
+						["Part"] = part,
+						["MeshId"] = "rbxassetid://"..meshid
+					}
+				}
+			}
+			_(args)
+		end
+		function SetTexture(part, texid)
+			local args = {
+				[1] = "SyncMesh",
+				[2] = {
+					[1] = {
+						["Part"] = part,
+						["TextureId"] = "rbxassetid://"..texid
+					}
+				}
+			}
+			_(args)
+		end
+		function SetName(part, stringg)
+			local args = {
+				[1] = "SetName",
+				[2] = {
+					[1] = part
+				},
+				[3] = stringg
+			}
+	
+			_(args)
+		end
+		function MeshResize(part,size)
+			local args = {
+				[1] = "SyncMesh",
+				[2] = {
+					[1] = {
+						["Part"] = part,
+						["Scale"] = size
+					}
+				}
+			}
+			_(args)
+		end
+		function Weld(part1, part2,lead)
+			local args = {
+				[1] = "CreateWelds",
+				[2] = {
+					[1] = part1,
+					[2] = part2
+				},
+				[3] = lead
+			}
+			_(args)
+	
+		end
+		function SetLocked(part,boolean)
+			local args = {
+				[1] = "SetLocked",
+				[2] = {
+					[1] = part
+				},
+				[3] = boolean
+			}
+			_(args)
+		end
+		function SetTrans(part,int)
+			local args = {
+				[1] = "SyncMaterial",
+				[2] = {
+					[1] = {
+						["Part"] = part,
+						["Transparency"] = int
+					}
+				}
+			}
+			_(args)
+		end
+		function CreateSpotlight(part)
+			local args = {
+				[1] = "CreateLights",
+				[2] = {
+					[1] = {
+						["Part"] = part,
+						["LightType"] = "SpotLight"
+					}
+				}
+			}
+			_(args)
+		end
+		function SyncLighting(part,brightness)
+			local args = {
+				[1] = "SyncLighting",
+				[2] = {
+					[1] = {
+						["Part"] = part,
+						["LightType"] = "SpotLight",
+						["Brightness"] = brightness
+					}
+				}
+			}
+			_(args)
+		end
+		function Color(part,color)
+			local args = {
+				[1] = "SyncColor",
+				[2] = {
+					[1] = {
+						["Part"] = part,
+						["Color"] = color --[[Color3]],
+						["UnionColoring"] = false
+					}
+				}
+			}
+			_(args)
+		end
+		function SpawnDecal(part,side)
+			local args = {
+				[1] = "CreateTextures",
+				[2] = {
+					[1] = {
+						["Part"] = part,
+						["Face"] = side,
+						["TextureType"] = "Decal"
+					}
+				}
+			}
+	
+			_(args)
+		end
+		function AddDecal(part,asset,side)
+			local args = {
+				[1] = "SyncTexture",
+				[2] = {
+					[1] = {
+						["Part"] = part,
+						["Face"] = side,
+						["TextureType"] = "Decal",
+						["Texture"] = "rbxassetid://".. asset
+					}
+				}
+			}
+			_(args)
+		end
+	
+		function spam(id)
+			for i,v in game.workspace:GetDescendants() do
+				if v:IsA("BasePart") then
+					spawn(function()
+						SetLocked(v,false)
+						SpawnDecal(v,Enum.NormalId.Front)
+						AddDecal(v,id,Enum.NormalId.Front)
+	
+						SpawnDecal(v,Enum.NormalId.Back)
+						AddDecal(v,id,Enum.NormalId.Back)
+	
+						SpawnDecal(v,Enum.NormalId.Right)
+						AddDecal(v,id,Enum.NormalId.Right)
+	
+						SpawnDecal(v,Enum.NormalId.Left)
+						AddDecal(v,id,Enum.NormalId.Left)
+	
+						SpawnDecal(v,Enum.NormalId.Bottom)
+						AddDecal(v,id,Enum.NormalId.Bottom)
+	
+						SpawnDecal(v,Enum.NormalId.Top)
+						AddDecal(v,id,Enum.NormalId.Top)
+					end)
+				end
+			end 
+		end
+		spam("87894992470595")
+	end)
+end
+coroutine.wrap(UJIYJX_fake_script)()
+local function SXJESR_fake_script() -- TextButton_35.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_35)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";sh TEAM CZERKIDD WAS HERE!!")
+	end)
+end
+coroutine.wrap(SXJESR_fake_script)()
+local function ZQLIG_fake_script() -- TextButton_39.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_39)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local player = game.Players.LocalPlayer
+		local char = player.Character
+		local tool
+		for i,v in player:GetDescendants() do
+			if v.Name == "SyncAPI" then
+				tool = v.Parent
+			end
+		end
+		for i,v in game.ReplicatedStorage:GetDescendants() do
+			if v.Name == "SyncAPI" then
+				tool = v.Parent
+			end
+		end
+		remote = tool.SyncAPI.ServerEndpoint
+		function _(args)
+			remote:InvokeServer(unpack(args))
+		end
+		function SetCollision(part,boolean)
+			local args = {
+				[1] = "SyncCollision",
+				[2] = {
+					[1] = {
+						["Part"] = part,
+						["CanCollide"] = boolean
+					}
+				}
+			}
+			_(args)
+		end
+		function SetAnchor(boolean,part)
+			local args = {
+				[1] = "SyncAnchor",
+				[2] = {
+					[1] = {
+						["Part"] = part,
+						["Anchored"] = boolean
+					}
+				}
+			}
+			_(args)
+		end
+		function CreatePart(cf,parent)
+			local args = {
+				[1] = "CreatePart",
+				[2] = "Normal",
+				[3] = cf,
+				[4] = parent
+			}
+			_(args)
+		end
+		function DestroyPart(part)
+			local args = {
+				[1] = "Remove",
+				[2] = {
+					[1] = part
+				}
+			}
+			_(args)
+		end
+		function MovePart(part,cf)
+			local args = {
+				[1] = "SyncMove",
+				[2] = {
+					[1] = {
+						["Part"] = part,
+						["CFrame"] = cf
+					}
+				}
+			}
+			_(args)
+		end
+		function Resize(part,size,cf)
+			local args = {
+				[1] = "SyncResize",
+				[2] = {
+					[1] = {
+						["Part"] = part,
+						["CFrame"] = cf,
+						["Size"] = size
+					}
+				}
+			}
+			_(args)
+		end
+		function AddMesh(part)
+			local args = {
+				[1] = "CreateMeshes",
+				[2] = {
+					[1] = {
+						["Part"] = part
+					}
+				}
+			}
+			_(args)
+		end
+	
+		function SetMesh(part,meshid)
+			local args = {
+				[1] = "SyncMesh",
+				[2] = {
+					[1] = {
+						["Part"] = part,
+						["MeshId"] = "rbxassetid://"..meshid
+					}
+				}
+			}
+			_(args)
+		end
+		function SetTexture(part, texid)
+			local args = {
+				[1] = "SyncMesh",
+				[2] = {
+					[1] = {
+						["Part"] = part,
+						["TextureId"] = "rbxassetid://"..texid
+					}
+				}
+			}
+			_(args)
+		end
+		function SetName(part, stringg)
+			local args = {
+				[1] = "SetName",
+				[2] = {
+					[1] = part
+				},
+				[3] = stringg
+			}
+	
+			_(args)
+		end
+		function MeshResize(part,size)
+			local args = {
+				[1] = "SyncMesh",
+				[2] = {
+					[1] = {
+						["Part"] = part,
+						["Scale"] = size
+					}
+				}
+			}
+			_(args)
+		end
+		function Weld(part1, part2,lead)
+			local args = {
+				[1] = "CreateWelds",
+				[2] = {
+					[1] = part1,
+					[2] = part2
+				},
+				[3] = lead
+			}
+			_(args)
+	
+		end
+		function SetLocked(part,boolean)
+			local args = {
+				[1] = "SetLocked",
+				[2] = {
+					[1] = part
+				},
+				[3] = boolean
+			}
+			_(args)
+		end
+		function SetTrans(part,int)
+			local args = {
+				[1] = "SyncMaterial",
+				[2] = {
+					[1] = {
+						["Part"] = part,
+						["Transparency"] = int
+					}
+				}
+			}
+			_(args)
+		end
+		function CreateSpotlight(part)
+			local args = {
+				[1] = "CreateLights",
+				[2] = {
+					[1] = {
+						["Part"] = part,
+						["LightType"] = "SpotLight"
+					}
+				}
+			}
+			_(args)
+		end
+		function SyncLighting(part,brightness)
+			local args = {
+				[1] = "SyncLighting",
+				[2] = {
+					[1] = {
+						["Part"] = part,
+						["LightType"] = "SpotLight",
+						["Brightness"] = brightness
+					}
+				}
+			}
+			_(args)
+		end
+		function Color(part,color)
+			local args = {
+				[1] = "SyncColor",
+				[2] = {
+					[1] = {
+						["Part"] = part,
+						["Color"] = color --[[Color3]],
+						["UnionColoring"] = false
+					}
+				}
+			}
+			_(args)
+		end
+		function SpawnDecal(part,side)
+			local args = {
+				[1] = "CreateTextures",
+				[2] = {
+					[1] = {
+						["Part"] = part,
+						["Face"] = side,
+						["TextureType"] = "Decal"
+					}
+				}
+			}
+	
+			_(args)
+		end
+		function AddDecal(part,asset,side)
+			local args = {
+				[1] = "SyncTexture",
+				[2] = {
+					[1] = {
+						["Part"] = part,
+						["Face"] = side,
+						["TextureType"] = "Decal",
+						["Texture"] = "rbxassetid://".. asset
+					}
+				}
+			}
+			_(args)
+		end
+	
+		function spam(id)
+			for i,v in game.workspace:GetDescendants() do
+				if v:IsA("BasePart") then
+					spawn(function()
+						SetLocked(v,false)
+						SpawnDecal(v,Enum.NormalId.Front)
+						AddDecal(v,id,Enum.NormalId.Front)
+	
+						SpawnDecal(v,Enum.NormalId.Back)
+						AddDecal(v,id,Enum.NormalId.Back)
+	
+						SpawnDecal(v,Enum.NormalId.Right)
+						AddDecal(v,id,Enum.NormalId.Right)
+	
+						SpawnDecal(v,Enum.NormalId.Left)
+						AddDecal(v,id,Enum.NormalId.Left)
+	
+						SpawnDecal(v,Enum.NormalId.Bottom)
+						AddDecal(v,id,Enum.NormalId.Bottom)
+	
+						SpawnDecal(v,Enum.NormalId.Top)
+						AddDecal(v,id,Enum.NormalId.Top)
+					end)
+				end
+			end 
+		end
+		spam("78908605167046")
+	end)
+end
+coroutine.wrap(ZQLIG_fake_script)()
+local function VXWS_fake_script() -- TextButton_40.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_40)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local player = game.Players.LocalPlayer
+		local char = player.Character
+		local tool
+		for i,v in player:GetDescendants() do
+			if v.Name == "SyncAPI" then
+				tool = v.Parent
+			end
+		end
+		for i,v in game.ReplicatedStorage:GetDescendants() do
+			if v.Name == "SyncAPI" then
+				tool = v.Parent
+			end
+		end
+		remote = tool.SyncAPI.ServerEndpoint
+		function _(args)
+			remote:InvokeServer(unpack(args))
+		end
+		function SetCollision(part,boolean)
+			local args = {
+				[1] = "SyncCollision",
+				[2] = {
+					[1] = {
+						["Part"] = part,
+						["CanCollide"] = boolean
+					}
+				}
+			}
+			_(args)
+		end
+		function SetAnchor(boolean,part)
+			local args = {
+				[1] = "SyncAnchor",
+				[2] = {
+					[1] = {
+						["Part"] = part,
+						["Anchored"] = boolean
+					}
+				}
+			}
+			_(args)
+		end
+		function CreatePart(cf,parent)
+			local args = {
+				[1] = "CreatePart",
+				[2] = "Normal",
+				[3] = cf,
+				[4] = parent
+			}
+			_(args)
+		end
+		function DestroyPart(part)
+			local args = {
+				[1] = "Remove",
+				[2] = {
+					[1] = part
+				}
+			}
+			_(args)
+		end
+		function MovePart(part,cf)
+			local args = {
+				[1] = "SyncMove",
+				[2] = {
+					[1] = {
+						["Part"] = part,
+						["CFrame"] = cf
+					}
+				}
+			}
+			_(args)
+		end
+		function Resize(part,size,cf)
+			local args = {
+				[1] = "SyncResize",
+				[2] = {
+					[1] = {
+						["Part"] = part,
+						["CFrame"] = cf,
+						["Size"] = size
+					}
+				}
+			}
+			_(args)
+		end
+		function AddMesh(part)
+			local args = {
+				[1] = "CreateMeshes",
+				[2] = {
+					[1] = {
+						["Part"] = part
+					}
+				}
+			}
+			_(args)
+		end
+	
+		function SetMesh(part,meshid)
+			local args = {
+				[1] = "SyncMesh",
+				[2] = {
+					[1] = {
+						["Part"] = part,
+						["MeshId"] = "rbxassetid://"..meshid
+					}
+				}
+			}
+			_(args)
+		end
+		function SetTexture(part, texid)
+			local args = {
+				[1] = "SyncMesh",
+				[2] = {
+					[1] = {
+						["Part"] = part,
+						["TextureId"] = "rbxassetid://"..texid
+					}
+				}
+			}
+			_(args)
+		end
+		function SetName(part, stringg)
+			local args = {
+				[1] = "SetName",
+				[2] = {
+					[1] = part
+				},
+				[3] = stringg
+			}
+	
+			_(args)
+		end
+		function MeshResize(part,size)
+			local args = {
+				[1] = "SyncMesh",
+				[2] = {
+					[1] = {
+						["Part"] = part,
+						["Scale"] = size
+					}
+				}
+			}
+			_(args)
+		end
+		function Weld(part1, part2,lead)
+			local args = {
+				[1] = "CreateWelds",
+				[2] = {
+					[1] = part1,
+					[2] = part2
+				},
+				[3] = lead
+			}
+			_(args)
+	
+		end
+		function SetLocked(part,boolean)
+			local args = {
+				[1] = "SetLocked",
+				[2] = {
+					[1] = part
+				},
+				[3] = boolean
+			}
+			_(args)
+		end
+		function SetTrans(part,int)
+			local args = {
+				[1] = "SyncMaterial",
+				[2] = {
+					[1] = {
+						["Part"] = part,
+						["Transparency"] = int
+					}
+				}
+			}
+			_(args)
+		end
+		function CreateSpotlight(part)
+			local args = {
+				[1] = "CreateLights",
+				[2] = {
+					[1] = {
+						["Part"] = part,
+						["LightType"] = "SpotLight"
+					}
+				}
+			}
+			_(args)
+		end
+		function SyncLighting(part,brightness)
+			local args = {
+				[1] = "SyncLighting",
+				[2] = {
+					[1] = {
+						["Part"] = part,
+						["LightType"] = "SpotLight",
+						["Brightness"] = brightness
+					}
+				}
+			}
+			_(args)
+		end
+		function Color(part,color)
+			local args = {
+				[1] = "SyncColor",
+				[2] = {
+					[1] = {
+						["Part"] = part,
+						["Color"] = color --[[Color3]],
+						["UnionColoring"] = false
+					}
+				}
+			}
+			_(args)
+		end
+		function SpawnDecal(part,side)
+			local args = {
+				[1] = "CreateTextures",
+				[2] = {
+					[1] = {
+						["Part"] = part,
+						["Face"] = side,
+						["TextureType"] = "Decal"
+					}
+				}
+			}
+	
+			_(args)
+		end
+		function AddDecal(part,asset,side)
+			local args = {
+				[1] = "SyncTexture",
+				[2] = {
+					[1] = {
+						["Part"] = part,
+						["Face"] = side,
+						["TextureType"] = "Decal",
+						["Texture"] = "rbxassetid://".. asset
+					}
+				}
+			}
+			_(args)
+		end
+	
+		function spam(id)
+			for i,v in game.workspace:GetDescendants() do
+				if v:IsA("BasePart") then
+					spawn(function()
+						SetLocked(v,false)
+						SpawnDecal(v,Enum.NormalId.Front)
+						AddDecal(v,id,Enum.NormalId.Front)
+	
+						SpawnDecal(v,Enum.NormalId.Back)
+						AddDecal(v,id,Enum.NormalId.Back)
+	
+						SpawnDecal(v,Enum.NormalId.Right)
+						AddDecal(v,id,Enum.NormalId.Right)
+	
+						SpawnDecal(v,Enum.NormalId.Left)
+						AddDecal(v,id,Enum.NormalId.Left)
+	
+						SpawnDecal(v,Enum.NormalId.Bottom)
+						AddDecal(v,id,Enum.NormalId.Bottom)
+	
+						SpawnDecal(v,Enum.NormalId.Top)
+						AddDecal(v,id,Enum.NormalId.Top)
+					end)
+				end
+			end 
+		end
+		spam("136497648612992")
+	end)
+end
+coroutine.wrap(VXWS_fake_script)()
+local function HGHV_fake_script() -- TextButton_42.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_42)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		
+	end)
+end
+coroutine.wrap(HGHV_fake_script)()
+local function OBXWYB_fake_script() -- TextButton_43.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_43)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";spin all")
+	end)
+end
+coroutine.wrap(OBXWYB_fake_script)()
+local function IJYXB_fake_script() -- TextButton_44.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_44)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";savemap")
+	end)
+end
+coroutine.wrap(IJYXB_fake_script)()
+local function HBHA_fake_script() -- TextButton_45.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_45)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";loadmap")
+	end)
+end
+coroutine.wrap(HBHA_fake_script)()
+local function UXMW_fake_script() -- TextButton_46.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_46)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";chat all cZerkidd was here!! lol!!")
+	end)
+end
+coroutine.wrap(UXMW_fake_script)()
+local function ZYMYI_fake_script() -- TextButton_48.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_48)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";char all cZerkidd")
+		RequestCommand:InvokeServer(";title all cZerkidd worker")
+	end)
+end
+coroutine.wrap(ZYMYI_fake_script)()
+local function FDVXXH_fake_script() -- TextButton_49.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_49)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";title me cZerkidd")
+	end)
+end
+coroutine.wrap(FDVXXH_fake_script)()
+local function BIAUHQB_fake_script() -- TextButton_50.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_50)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";title all cZerkidd was here")
+	end)
+end
+coroutine.wrap(BIAUHQB_fake_script)()
+local function HPOPYNU_fake_script() -- TextButton_51.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_51)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";alert all make sure to join team cZerkidd!")
+	end)
+end
+coroutine.wrap(HPOPYNU_fake_script)()
+local function GVDNX_fake_script() -- TextButton_52.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_52)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";alert all cZerkidd was here!!")
+	end)
+end
+coroutine.wrap(GVDNX_fake_script)()
+local function BYSC_fake_script() -- TextButton_53.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_53)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";time 0")
+	end)
+	
+end
+coroutine.wrap(BYSC_fake_script)()
+local function UWIKAXC_fake_script() -- TextButton_54.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_54)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";time 12")
+	end)
+end
+coroutine.wrap(UWIKAXC_fake_script)()
+local function KBXFA_fake_script() -- TextButton_55.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_55)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local player = game.Players.LocalPlayer
+		local char = player.Character
+		local tool
+		for i,v in player:GetDescendants() do
+			if v.Name == "SyncAPI" then
+				tool = v.Parent
+			end
+		end
+		for i,v in game.ReplicatedStorage:GetDescendants() do
+			if v.Name == "SyncAPI" then
+				tool = v.Parent
+			end
+		end
+		remote = tool.SyncAPI.ServerEndpoint
+		function _(args)
+			remote:InvokeServer(unpack(args))
+		end
+		function SetCollision(part,boolean)
+			local args = {
+				[1] = "SyncCollision",
+				[2] = {
+					[1] = {
+						["Part"] = part,
+						["CanCollide"] = boolean
+					}
+				}
+			}
+			_(args)
+		end
+		function SetAnchor(boolean,part)
+			local args = {
+				[1] = "SyncAnchor",
+				[2] = {
+					[1] = {
+						["Part"] = part,
+						["Anchored"] = boolean
+					}
+				}
+			}
+			_(args)
+		end
+		function CreatePart(cf,parent)
+			local args = {
+				[1] = "CreatePart",
+				[2] = "Normal",
+				[3] = cf,
+				[4] = parent
+			}
+			_(args)
+		end
+		function DestroyPart(part)
+			local args = {
+				[1] = "Remove",
+				[2] = {
+					[1] = part
+				}
+			}
+			_(args)
+		end
+		function MovePart(part,cf)
+			local args = {
+				[1] = "SyncMove",
+				[2] = {
+					[1] = {
+						["Part"] = part,
+						["CFrame"] = cf
+					}
+				}
+			}
+			_(args)
+		end
+		function Resize(part,size,cf)
+			local args = {
+				[1] = "SyncResize",
+				[2] = {
+					[1] = {
+						["Part"] = part,
+						["CFrame"] = cf,
+						["Size"] = size
+					}
+				}
+			}
+			_(args)
+		end
+		function AddMesh(part)
+			local args = {
+				[1] = "CreateMeshes",
+				[2] = {
+					[1] = {
+						["Part"] = part
+					}
+				}
+			}
+			_(args)
+		end
+	
+		function SetMesh(part,meshid)
+			local args = {
+				[1] = "SyncMesh",
+				[2] = {
+					[1] = {
+						["Part"] = part,
+						["MeshId"] = "rbxassetid://"..meshid
+					}
+				}
+			}
+			_(args)
+		end
+		function SetTexture(part, texid)
+			local args = {
+				[1] = "SyncMesh",
+				[2] = {
+					[1] = {
+						["Part"] = part,
+						["TextureId"] = "rbxassetid://"..texid
+					}
+				}
+			}
+			_(args)
+		end
+		function SetName(part, stringg)
+			local args = {
+				[1] = "SetName",
+				[2] = {
+					[1] = part
+				},
+				[3] = stringg
+			}
+	
+			_(args)
+		end
+		function MeshResize(part,size)
+			local args = {
+				[1] = "SyncMesh",
+				[2] = {
+					[1] = {
+						["Part"] = part,
+						["Scale"] = size
+					}
+				}
+			}
+			_(args)
+		end
+		function Weld(part1, part2,lead)
+			local args = {
+				[1] = "CreateWelds",
+				[2] = {
+					[1] = part1,
+					[2] = part2
+				},
+				[3] = lead
+			}
+			_(args)
+	
+		end
+		function SetLocked(part,boolean)
+			local args = {
+				[1] = "SetLocked",
+				[2] = {
+					[1] = part
+				},
+				[3] = boolean
+			}
+			_(args)
+		end
+		function SetTrans(part,int)
+			local args = {
+				[1] = "SyncMaterial",
+				[2] = {
+					[1] = {
+						["Part"] = part,
+						["Transparency"] = int
+					}
+				}
+			}
+			_(args)
+		end
+		function CreateSpotlight(part)
+			local args = {
+				[1] = "CreateLights",
+				[2] = {
+					[1] = {
+						["Part"] = part,
+						["LightType"] = "SpotLight"
+					}
+				}
+			}
+			_(args)
+		end
+		function SyncLighting(part,brightness)
+			local args = {
+				[1] = "SyncLighting",
+				[2] = {
+					[1] = {
+						["Part"] = part,
+						["LightType"] = "SpotLight",
+						["Brightness"] = brightness
+					}
+				}
+			}
+			_(args)
+		end
+		function Color(part,color)
+			local args = {
+				[1] = "SyncColor",
+				[2] = {
+					[1] = {
+						["Part"] = part,
+						["Color"] = color --[[Color3]],
+						["UnionColoring"] = false
+					}
+				}
+			}
+			_(args)
+		end
+		function SpawnDecal(part,side)
+			local args = {
+				[1] = "CreateTextures",
+				[2] = {
+					[1] = {
+						["Part"] = part,
+						["Face"] = side,
+						["TextureType"] = "Decal"
+					}
+				}
+			}
+	
+			_(args)
+		end
+		function AddDecal(part,asset,side)
+			local args = {
+				[1] = "SyncTexture",
+				[2] = {
+					[1] = {
+						["Part"] = part,
+						["Face"] = side,
+						["TextureType"] = "Decal",
+						["Texture"] = "rbxassetid://".. asset
+					}
+				}
+			}
+			_(args)
+		end
+	
+		function spam(id)
+			for i,v in game.workspace:GetDescendants() do
+				if v:IsA("BasePart") then
+					spawn(function()
+						SetLocked(v,false)
+						SpawnDecal(v,Enum.NormalId.Front)
+						AddDecal(v,id,Enum.NormalId.Front)
+	
+						SpawnDecal(v,Enum.NormalId.Back)
+						AddDecal(v,id,Enum.NormalId.Back)
+	
+						SpawnDecal(v,Enum.NormalId.Right)
+						AddDecal(v,id,Enum.NormalId.Right)
+	
+						SpawnDecal(v,Enum.NormalId.Left)
+						AddDecal(v,id,Enum.NormalId.Left)
+	
+						SpawnDecal(v,Enum.NormalId.Bottom)
+						AddDecal(v,id,Enum.NormalId.Bottom)
+	
+						SpawnDecal(v,Enum.NormalId.Top)
+						AddDecal(v,id,Enum.NormalId.Top)
+					end)
+				end
+			end 
+		end
+		spam("109131602768759")
+	end)
+end
+coroutine.wrap(KBXFA_fake_script)()
+local function KHGAV_fake_script() -- TextButton_56.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_56)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";music 1839246711 ;volume inf")
+	end)
+end
+coroutine.wrap(KHGAV_fake_script)()
+local function YWCG_fake_script() -- TextButton_57.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_57)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";music 127653283576622 ;volume inf")
+	end)
+end
+coroutine.wrap(YWCG_fake_script)()
+local function BEYEOWF_fake_script() -- TextButton_58.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_58)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";music 121312813132959 ;volume inf")
+	end)
+end
+coroutine.wrap(BEYEOWF_fake_script)()
+local function XCGXXB_fake_script() -- TextButton_59.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_59)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";music 128186476216166 ;volume inf")
+	end)
+end
+coroutine.wrap(XCGXXB_fake_script)()
+local function RSNE_fake_script() -- TextButton_60.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_60)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";music 91475390903970 ;volume inf")
+	end)
+end
+coroutine.wrap(RSNE_fake_script)()
+local function SVZGORD_fake_script() -- TextButton_61.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_61)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";music 1839246711 ;volume inf")
+	end)
+end
+coroutine.wrap(SVZGORD_fake_script)()
+local function XBXEXDG_fake_script() -- TextButton_62.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_62)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";music 1839246711 ;volume inf")
+	end)
+end
+coroutine.wrap(XBXEXDG_fake_script)()
+local function YEJK_fake_script() -- TextButton_63.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_63)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";music 106282004905868 ;volume inf ;pitch 0.1")
+	end)
+end
+coroutine.wrap(YEJK_fake_script)()
+local function XXDJN_fake_script() -- TextButton_64.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_64)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";music 1839246711 ;volume inf")
+	end)
+end
+coroutine.wrap(XXDJN_fake_script)()
+local function LGEWWH_fake_script() -- TextButton_65.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_65)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";music 1839246711 ;volume inf")
+	end)
+end
+coroutine.wrap(LGEWWH_fake_script)()
+local function DCMQ_fake_script() -- TextButton_66.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_66)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";music 108217877598575 ;pitch 0.25 ;volume inf")
+	end)
+end
+coroutine.wrap(DCMQ_fake_script)()
+local function CTAIQDE_fake_script() -- TextButton_67.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_67)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";music 1839246711 ;volume inf")
+	end)
+end
+coroutine.wrap(CTAIQDE_fake_script)()
+local function UNWZSI_fake_script() -- TextButton_68.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_68)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";music 139874564810808 ;volume inf")
+	end)
+end
+coroutine.wrap(UNWZSI_fake_script)()
+local function DYDWOL_fake_script() -- TextButton_69.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_69)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";music 104357803186796 ;volume inf")
+	end)
+end
+coroutine.wrap(DYDWOL_fake_script)()
+local function FXGPFUQ_fake_script() -- TextButton_70.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_70)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";music 136247552074672 ;volume inf ;pitch 0.09")
+	end)
+end
+coroutine.wrap(FXGPFUQ_fake_script)()
+local function WQDHHK_fake_script() -- TextButton_71.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_71)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";music 1839246711 ;volume inf")
+	end)
+end
+coroutine.wrap(WQDHHK_fake_script)()
+local function QQNSHE_fake_script() -- TextButton_72.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_72)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";music 1836785840 ;volume inf ;pitch 2")
+	end)
+end
+coroutine.wrap(QQNSHE_fake_script)()
+local function WWMX_fake_script() -- TextButton_73.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_73)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";music 1839246711 ;volume inf")
+	end)
+end
+coroutine.wrap(WWMX_fake_script)()
+local function POET_fake_script() -- TextButton_74.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_74)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";music 1839246711 ;volume inf")
+	end)
+end
+coroutine.wrap(POET_fake_script)()
+local function YKYBR_fake_script() -- TextButton_75.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_75)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";music 128186476216166 ;volume inf")
+	end)
+end
+coroutine.wrap(YKYBR_fake_script)()
+local function JBNCAMM_fake_script() -- TextButton_76.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_76)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";music 1839246711 ;volume inf")
+	end)
+end
+coroutine.wrap(JBNCAMM_fake_script)()
+local function GDYZNPG_fake_script() -- TextButton_77.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_77)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";music 1839246711 ;volume inf")
+	end)
+end
+coroutine.wrap(GDYZNPG_fake_script)()
+local function EOJXWTH_fake_script() -- TextButton_78.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_78)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";music 1847661821 ;volume inf")
+	end)
+end
+coroutine.wrap(EOJXWTH_fake_script)()
+local function LAOJPPG_fake_script() -- TextButton_79.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_79)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";music 1839246711 ;volume inf")
+	end)
+end
+coroutine.wrap(LAOJPPG_fake_script)()
+local function VFOKR_fake_script() -- TextButton_80.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_80)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";music 1839246711 ;volume inf")
+	end)
+end
+coroutine.wrap(VFOKR_fake_script)()
+local function QCFUJI_fake_script() -- TextButton_81.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_81)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";music 92285400985709 ;volume inf")
+	end)
+end
+coroutine.wrap(QCFUJI_fake_script)()
+local function WEMYVN_fake_script() -- TextButton_82.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_82)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";music 1839246711 ;volume inf")
+	end)
+end
+coroutine.wrap(WEMYVN_fake_script)()
+local function LIQKFMK_fake_script() -- TextButton_83.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_83)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";music 72796362292502 ;volume inf ;pitch 0.1")
+	end)
+end
+coroutine.wrap(LIQKFMK_fake_script)()
+local function HPMXJB_fake_script() -- TextButton_84.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_84)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";music 129007552431697 ;volume inf ;pitch 0.1")
+	end)
+end
+coroutine.wrap(HPMXJB_fake_script)()
+local function YYZOUCW_fake_script() -- TextButton_85.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_85)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";music 104890812323357 ;volume inf ;pitch 0.1")
+	end)
+end
+coroutine.wrap(YYZOUCW_fake_script)()
+local function SBXRVWR_fake_script() -- TextButton_86.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_86)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";music 1839246879 ;volume inf")
+	end)
+end
+coroutine.wrap(SBXRVWR_fake_script)()
+local function JCYUFA_fake_script() -- TextButton_87.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_87)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";btools")
+		RequestCommand:InvokeServer(";buildingTools")
+	end)
+end
+coroutine.wrap(JCYUFA_fake_script)()
+local function YNJLXZ_fake_script() -- TextButton_88.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_88)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";music 1839246774 ;volume inf ;pitch 0.8")
+	end)
+end
+coroutine.wrap(YNJLXZ_fake_script)()
+local function BJUILIT_fake_script() -- TextButton_89.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_89)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";re")
+	end)
+end
+coroutine.wrap(BJUILIT_fake_script)()
+local function ACAK_fake_script() -- TextButton_90.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_90)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local ReplicatedStorage = game:GetService("ReplicatedStorage")
+		local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommand
+		RequestCommand:InvokeServer(";loopr6")
+	end)
+end
+coroutine.wrap(ACAK_fake_script)()
